@@ -1,8 +1,12 @@
+
 # 👨‍💻 Pedro Henrique dos Anjos
 
 ### Full Stack Developer | Java & Spring Boot | React.js | SQL
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 Building software, solving problems, and continuously evolving as a developer.
 
@@ -10,96 +14,56 @@ Building software, solving problems, and continuously evolving as a developer.
 
 ## 🚀 About Me
 
-I'm Pedro Henrique, a software developer passionate about technology, backend engineering, and building solutions that solve real-world problems.
+I'm Pedro Henrique, a Brazilian software developer passionate about technology, backend engineering, and building solutions that solve real-world problems.
 
 My main focus is developing full-stack applications, designing structured backend architectures, and creating efficient, maintainable, and scalable software.
 
-I believe in continuous learning, clean code, and using modern technologies to turn ideas into functional products.
-
-- 💻 Focused on **Backend Development with Java and Spring Boot**.
-- 🌐 Building modern interfaces with **React.js**.
-- 🗄️ Working with relational databases and SQL.
-- 🤖 **Claude-Powered Developer** — integrating AI into my development workflow to improve productivity, problem-solving, and software quality.
+- 💻 Backend Development with **Java and Spring Boot**.
+- 🌐 Frontend Development with **React.js**.
+- 🗄️ Relational Databases and SQL.
+- 🤖 **Claude-Powered Developer** — integrating AI into my development workflow.
 - 📚 Always learning, building, and exploring new technologies.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend Development
+**Backend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,spring,maven](https://skillicons.dev/icons?i=java,spring,maven)" /> \</p>
+![Java](https://skillicons.dev/icons?i=java,spring,maven)
 
-- Java
-- Spring Boot
-- Spring Data JPA
-- RESTful APIs
-- Maven
+**Frontend Development**
 
-### Frontend Development
+![React](https://skillicons.dev/icons?i=react,js,html,css)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css](https://skillicons.dev/icons?i=react,js,html,css)" />
-\</p>
+**Databases**
 
-- React.js
-- JavaScript
-- HTML5 & CSS3
-- Component-based architecture
+![Databases](https://skillicons.dev/icons?i=postgres,mysql)
 
-### Database & Tools
+**Tools & Environment**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,git,github,idea,vscode](https://skillicons.dev/icons?i=postgres,mysql,git,github,idea,vscode)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,idea,vscode)
 
-- PostgreSQL
-- MySQL
-- SQL
-- Git & GitHub
-- IntelliJ IDEA
-- VS Code
+**AI-Assisted Development**
 
-### AI-Assisted Development
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_Assisted_Development-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AI_Assisted_Development-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
-\</p>
-
-I leverage AI-powered development tools as part of my engineering workflow, using them to:
-
-- Accelerate development and debugging.
-- Explore architectural solutions.
-- Improve code quality and documentation.
-- Understand complex technical concepts.
-- Build more efficiently without compromising technical understanding.
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ---
 
 ## 💡 Featured Projects
 
 ### 💰 WalletFlow
+Personal finance management application.
 
-**Personal Finance Management System**
-
-A financial management application designed to help users organize their income and expenses.
-
-`Java` `Spring Boot` `React` `PostgreSQL`
+`Java` `Spring Boot` `PostgreSQL`
 
 ### 🏢 SmartApart
+Apartment and condominium management system.
 
-**Apartment Management System**
-
-A software solution designed to simplify condominium management, communication, and daily operations.
-
-`React` `Java` `Database Integration`
+`React` `JavaScript` `Database`
 
 ### 📦 Inventory Management System
-
-**Stock & Inventory Control**
-
-A full-stack application focused on inventory management, stock operations, and business organization.
+Inventory and stock management software.
 
 `Node.js` `React` `Database`
 
@@ -107,14 +71,11 @@ A full-stack application focused on inventory management, stock operations, and 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=PedroHenriqueAnjos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=PedroHenriqueAnjos\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHenriqueAnjos&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHenriqueAnjos\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=phanjsdev&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=PedroHenriqueAnjos&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=PedroHenriqueAnjos\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=phanjsdev&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=phanjsdev&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -123,19 +84,19 @@ A full-stack application focused on inventory management, stock operations, and 
 - Deepen my knowledge of Java and Spring Boot.
 - Improve backend architecture and software engineering practices.
 - Build complete and well-structured full-stack applications.
-- Explore cloud computing, cybersecurity, and scalable systems.
-- Grow as a software engineer through real-world projects and continuous learning.
+- Explore cloud computing and cybersecurity.
+- Grow as a software engineer through real-world projects.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phanjsdev)
 
-\<p align="left">   \<a href="[https://github.com/PedroHenriqueAnjos](https://github.com/PedroHenriqueAnjos)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/SEU-LINKEDIN)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 ---
 
-\<p align="center">   \<i>"Great software is built through curiosity, consistency, and the willingness to keep learning."\</i> \</p>
+> "Great software is built through curiosity, consistency, and the willingness to keep learning."
 
-\<p align="center">   \<b>Thanks for visiting my profile! 🚀\</b> \</p>
+⭐ Thanks for visiting my profile!
