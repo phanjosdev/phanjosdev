@@ -11,9 +11,9 @@
 <h1>Habilidades</h1>
 <div style="display: inline_block">
   <img align="center" alt="Pedro-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Pedro-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactjs/css3-original.svg">
+  <img src="https://jsdelivr.net" alt="React" width="40" height="40" />
   <img align="center" alt="Pedro-Java" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Pedro-Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/springboot/python-original.svg">
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/spring_boot.png" alt="Spring Boot" height="40" />
 </div>
 
 <h1>Minhas Redes</h1>
